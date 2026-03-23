@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<link rel="stylesheet" href="styles/style.css"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="scripts/script.js" defer></script>
+<title>MOTION HUB</title>
+
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">
+        <img src="images/logo.png" alt="Motion Hub Logo">
+    </div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="workout.html">Workout</a>
+        <a href="nutrition.html">Nutrition</a>
+        <a href="guides.html">Guides</a>
+        <a href="fitness science.html">Fitness Science</a>
+        <a href="plans.html">Plans</a>
+        <a href="start training.html" class="cta-btn">Start Training</a>
+    </div>
+</nav>
+
+<section class="hero-slider">
+  <div class="slide active" style="background-image: url('images/cardio.jpg');"></div>
+  <div class="slide" style="background-image: url('images/dumbell 2.0.jpg');"></div>
+  <div class="slide" style="background-image: url('images/pushups 2.0.jpg');"></div>
+  
+  <div class="hero-content1">
+    <h1>Welcome to Motion Hub</h1>
+    <p>Your ultimate destination for fitness, nutrition, and expert guidance. Join our community and start your transformation today!</p>
+    <p>Move with purpose. Train with passion. Transform your lifestyle with expert guidance and a supportive fitness community.</p>
+  </div>
+</section>
+<section class="hero">
+
+  <div class="hero-content">
+    <h1>Transform Your Body. Transform Your Life.</h1>
+
+    <p>
+      MotionHub is your ultimate fitness destination. Train with expert coaches,
+      access modern equipment, and join a community that pushes you to be your best limit. 
+    </p>
+
+    <a href="#" class="hero-btn">Start Your Fitness Journey</a>
+  </div>
+
+</section>
+
+  <h2>Our Training Programs</h2>
+
+  <div class="program-container">
+
+    <div class="program-card">
+      <h3>Strength Training</h3>
+      <p>Build muscle and increase power with guided strength workouts.</p>
+    </div>
+
+    <div class="program-card">
+      <h3>Cardio Fitness</h3>
+      <p>Improve endurance and heart health with energizing cardio sessions.</p>
+    </div>
+
+    <div class="program-card">
+      <h3>HIIT Training</h3>
+      <p>High intensity workouts designed to burn fat and boost metabolism.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="trainers">
+
+  <h2>Meet Our Trainers</h2>
+
+  <div class="trainer-container">
+
+    <div class="trainer-card">
+      <h3>Alex Mensah</h3>
+      <p>Certified strength coach with 8 years of experience.</p>
+    </div>
+
+    <div class="trainer-card">
+      <h3>Linda Owusu</h3>
+      <p>Specialist in cardio fitness and weight loss programs.</p>
+    </div>
+
+    <div class="trainer-card">
+      <h3>Daniel Boateng</h3>
+      <p>Professional HIIT trainer helping clients reach peak performance.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<script>
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
+<footer class="motionhub-footer">
+  <div class="footer-container">
+
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Workout</a></li>
+        <li><a href="#">Nutrition</a></li>
+        <li><a href="#">Guides</a></li>
+         <li><a href="fitness science.html">Fitness Science</a></li>
+         <li><a href="#">Plans</a></li>
+          <li><a href="#">Start Training</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-programs">
+      <h3>Programs</h3>
+      <ul>
+        <li><a href="#">Weight Training</a></li>
+        <li><a href="#">Cardio Fitness</a></li>
+        <li><a href="#">Yoga Sessions</a></li>
+        <li><a href="#">HIIT Classes</a></li>
+        <li><a href="#">Personal Coaching</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Get In Touch</h3>
+      <p>Email: nanakoa2013@gmail.com</p>
+      <p>Phone: +233 53 784 7472</p>
+      <p>Location: Accra, Ghana</p>
+
+      <div class="footer-socials">
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 MotionHub Fitness. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>

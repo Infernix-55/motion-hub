@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Fitness Science - MOTION HUB</title>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <img src="images/logo.png" alt="Motion Hub Logo">
+        </div>
+
+        <div class="menu-toggle" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="workout.html">Workout</a>
+            <a href="nutrition.html">Nutrition</a>
+            <a href="guides.html">Guides</a>
+            <a href="fitness science.html">Fitness Science</a>
+            <a href="plans.html">Plans</a>
+            <a href="start training.html" class="cta-btn">Start Training</a>
+        </div>
+    </nav>
+
+    <section class="hero-slider">
+        <div class="slide active" style="background-image: url('images/cardio.jpg');"></div>
+        <div class="slide" style="background-image: url('images/dumbell 2.0.jpg');"></div>
+        <div class="slide" style="background-image: url('images/pushups 2.0.jpg');"></div>
+        
+        <div class="hero-content1">
+            <h1>The Science Behind Fitness</h1>
+            <p>Understand the biology and biomechanics that drive your fitness progress.</p>
+            <p>Learn how your body adapts, grows stronger, and transforms through science-backed training methods.</p>
+        </div>
+    </section>
+
+    <section class="fitness-science-section">
+        <div class="science-container">
+            <h1>Fitness Science: Building Your Knowledge</h1>
+            <p class="section-intro">Discover the scientific principles that make fitness training effective and learn how to optimize your workouts for maximum results.</p>
+
+            <!-- Muscle Physiology -->
+            <div class="science-card-container">
+                <div class="science-card">
+                    <div class="science-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Muscle Physiology</h3>
+                    <p><strong>Muscle Growth (Hypertrophy):</strong> When you train with resistance, microscopic tears occur in muscle fibers. During recovery, your body repairs these tears, building them back larger and stronger through protein synthesis.</p>
+                    <p><strong>Muscle Fiber Types:</strong> Type I (Slow-Twitch) fibers are endurance-focused and resistant to fatigue. Type II (Fast-Twitch) fibers generate power and size, ideal for strength training.</p>
+                    <p><strong>Progressive Overload:</strong> Continuously challenging your muscles with increased weight, reps, or intensity forces adaptation and growth.</p>
+                </div>
+
+                <div class="science-card">
+                    <div class="science-icon">
+                        <i class="fas fa-heart-pulse"></i>
+                    </div>
+                    <h3>Cardiovascular Adaptations</h3>
+                    <p><strong>Heart Efficiency:</strong> Regular cardio training increases stroke volume (blood pumped per heartbeat), reducing resting heart rate and improving oxygen distribution.</p>
+                    <p><strong>Aerobic Capacity (VO2 Max):</strong> The maximum amount of oxygen your body can utilize. Higher VO2 Max indicates better cardiovascular fitness and endurance.</p>
+                    <p><strong>Capillary Development:</strong> Consistent cardio expands the network of capillaries delivering oxygen and nutrients to muscles.</p>
+                </div>
+
+                <div class="science-card">
+                    <div class="science-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Energy Systems</h3>
+                    <p><strong>ATP-PCr System (0-10 seconds):</strong> Provides immediate energy for explosive movements. Lasts only seconds before fatigue.</p>
+                    <p><strong>Anaerobic Glycolysis (10 seconds - 3 minutes):</strong> Breaks down glucose without oxygen, creating lactate and providing energy for high-intensity efforts.</p>
+                    <p><strong>Aerobic System (3+ minutes):</strong> Uses oxygen to efficiently convert carbs and fats into energy for sustained activities.</p>
+                </div>
+            </div>
+
+            <!-- Recovery & Adaptation -->
+            <div class="science-card-container">
+                <div class="science-card">
+                    <div class="science-icon">
+                        <i class="fas fa-moon"></i>
+                    </div>
+                    <h3>Recovery & Adaptation</h3>
+                    <p><strong>Supercompensation:</strong> After training stress, your body adapts to become stronger. Rest allows this adaptation to occur.</p>
+                    <p><strong>Sleep Quality:</strong> Growth hormone peaks during deep sleep, critical for muscle repair and recovery. Aim for 7-9 hours nightly.</p>
+                    <p><strong>Nutrient Timing:</strong> Post-workout nutrition replenishes glycogen and provides amino acids for muscle repair within 30-60 minutes.</p>
+                </div>
+
+                <div class="science-card">
+                    <div class="science-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Neural Adaptations</h3>
+                    <p><strong>Motor Unit Recruitment:</strong> Your nervous system learns to activate more muscle fibers efficiently, increasing strength without immediate muscle growth.</p>
+                    <p><strong>Neuromuscular Coordination:</strong> Consistent training improves muscle-brain communication, leading to better form, power, and injury prevention.</p>
+                    <p><strong>Mind-Muscle Connection:</strong> Deliberate focus during exercises enhances neural pathways and muscle activation patterns.</p>
+                </div>
+
+                <div class="science-card">
+                    <div class="science-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>Metabolism & Fat Loss</h3>
+                    <p><strong>EPOC (Excess Post-Exercise Oxygen Consumption):</strong> Your body burns extra calories for hours after intense exercise as it returns to baseline.</p>
+                    <p><strong>Basal Metabolic Rate (BMR):</strong> Muscle tissue burns calories at rest. More muscle means higher BMR and easier fat loss.</p>
+                    <p><strong>Caloric Deficit:</strong> Fat loss requires consuming fewer calories than you burn. Combined with training, this targets fat while preserving muscle.</p>
+                </div>
+            </div>
+
+            <!-- Training Principles -->
+            <div class="science-principles">
+                <h2>Key Training Principles</h2>
+                <div class="principles-grid">
+                    <div class="principle-item">
+                        <h4>Progressive Overload</h4>
+                        <p>Gradually increase weight, reps, sets, or intensity to continually challenge muscles and prompt adaptation.</p>
+                    </div>
+                    <div class="principle-item">
+                        <h4>Specificity</h4>
+                        <p>Your body adapts specifically to the demands placed on it. Train the way you want to develop.</p>
+                    </div>
+                    <div class="principle-item">
+                        <h4>Consistency</h4>
+                        <p>Regularly applied training stimuli over weeks and months produce measurable adaptations and results.</p>
+                    </div>
+                    <div class="principle-item">
+                        <h4>Recovery</h4>
+                        <p>Adaptation occurs during rest. Without adequate recovery, progress stalls and injury risk increases.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hormones in Fitness -->
+            <div class="science-hormones">
+                <h2>Key Hormones in Fitness</h2>
+                <div class="hormone-grid">
+                    <div class="hormone-card">
+                        <h4>Testosterone</h4>
+                        <p>Drives muscle growth, bone density, and strength gains. Elevated through resistance training.</p>
+                    </div>
+                    <div class="hormone-card">
+                        <h4>Growth Hormone</h4>
+                        <p>Peaks during sleep and intense exercise. Facilitates muscle repair and fat breakdown.</p>
+                    </div>
+                    <div class="hormone-card">
+                        <h4>Cortisol</h4>
+                        <p>Stress hormone elevated during intense training. Necessary for performance but excessive levels hamper recovery.</p>
+                    </div>
+                    <div class="hormone-card">
+                        <h4>Insulin</h4>
+                        <p>Helps transport nutrients to cells for recovery and growth. Most active post-workout with carbs and protein intake.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="motionhub-footer">
+      <div class="footer-container">
+
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="workout.html">Workout</a></li>
+            <li><a href="nutrition.html">Nutrition</a></li>
+            <li><a href="guides.html">Guides</a></li>
+            <li><a href="fitness science.html">Fitness Science</a></li>
+            <li><a href="plans.html">Plans</a></li>
+            <li><a href="start training.html">Start Training</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-programs">
+          <h3>Programs</h3>
+          <ul>
+            <li><a href="#">Weight Training</a></li>
+            <li><a href="#">Cardio Fitness</a></li>
+            <li><a href="#">Yoga Sessions</a></li>
+            <li><a href="#">HIIT Classes</a></li>
+            <li><a href="#">Personal Coaching</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h3>Get In Touch</h3>
+          <p>Email: nanakoa2013@gmail.com</p>
+          <p>Phone: +233 53 784 7472</p>
+          <p>Location: Accra, Ghana</p>
+
+          <div class="footer-socials">
+            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 MotionHub Fitness. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="scripts/script.js" defer></script>
+</body>
+</html>

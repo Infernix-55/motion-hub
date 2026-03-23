@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Start Training</title>
+</head>
+<body>
+    <section class="training-section">
+        <div class="training-container">
+            <div class="training-header">
+                <h1>Start Your Journey</h1>
+                <p>Join our fitness community and begin your transformation today. Fill out the form below to get started!</p>
+            </div>
+
+            <!-- Already Subscribed Message -->
+            <div class="already-subscribed" id="alreadySubscribed">
+                <div class="checkmark">
+                    <i class="fas fa-check"></i>
+                </div>
+                <h1>You're Already Subscribed!</h1>
+                <p>Great news! You already have access to our premium training plans. Let's get you started on your fitness journey.</p>
+                <button onclick="window.location.href='plans.html'" class="start-plans-btn">Go to Your Plans</button>
+            </div>
+
+            <!-- Training Form (shown only if not subscribed) -->
+            <form class="training-form" id="trainingForm" style="display: block;">
+                <div class="form-group">
+                    <input type="text" placeholder="First Name" name="first_name" id="firstName" required>
+                    <input type="text" placeholder="Last Name" name="last_name" id="lastName" required>
+                </div>
+
+                <div class="form-group full">
+                    <input type="email" placeholder="Email Address" name="user_email" id="userEmail" required>
+                </div>
+
+                <div class="form-group full">
+                    <textarea placeholder="Tell us about your fitness goals and any comments..." name="user_comment" id="userComment"></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Start Training</button>
+            </form>
+        </div>
+    </section>
+    <script src="scripts/script.js" defer></script>
+</body>
+</html>

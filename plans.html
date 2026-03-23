@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Training Plans</title>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <img src="images/logo.png" alt="Motion Hub Logo">
+        </div>
+
+        <div class="menu-toggle" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="workout.html">Workout</a>
+            <a href="nutrition.html">Nutrition</a>
+            <a href="guides.html">Guides</a>
+            <a href="fitness science.html">Fitness Science</a>
+            <a href="plans.html">Plans</a>
+            <a href="start training.html" class="cta-btn">Start Training</a>
+        </div>
+    </nav>
+
+    <section class="hero-slider">
+        <div class="slide active" style="background-image: url('images/cardio.jpg');"></div>
+        <div class="slide" style="background-image: url('images/dumbell 2.0.jpg');"></div>
+        <div class="slide" style="background-image: url('images/pushups 2.0.jpg');"></div>
+        
+        <div class="hero-content1">
+            <h1>Training Plans Tailored For You</h1>
+            <p>Find the perfect workout program designed to match your fitness level and goals.</p>
+            <p>Unlock personalized plans with BMI-based recommendations and expert guidance.</p>
+        </div>
+    </section>
+
+    <section class="plans-section">
+        <div class="plans-container">
+            <!-- Subscription Gate -->
+            <div class="subscription-gate" id="subscriptionGate">
+                <div class="lock-icon">
+                    <i class="fas fa-lock"></i>
+                </div>
+                <h1>Premium Training Plans</h1>
+                <p>Unlock exclusive workout plans designed by fitness experts to help you reach your goals faster.</p>
+                
+                <div class="subscription-info">
+                    <p style="font-size: 16px; color: #fed532; font-weight: 700; margin-bottom: 20px;">Subscribe to get access to:</p>
+                    <ul>
+                        <li>Personalized 12-week training programs</li>
+                        <li>Progressive strength & endurance plans</li>
+                        <li>Nutrition guidance & meal plans</li>
+                        <li>Weekly progress tracking tools</li>
+                        <li>Expert tips & form demonstrations</li>
+                        <li>Community support & challenges</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <button class="subscribe-btn" onclick="window.location.href='start training.html'">Subscribe Now</button>
+                </div>
+            </div>
+
+            <!-- Plans Content (shown after subscription) -->
+            <div class="plans-content" id="plansContent">
+                <h1>Your Training Plans</h1>
+                <p style="color: #cbd5f5; margin-bottom: 50px; font-size: 16px;">Find the perfect plan for your fitness level. Use our BMI calculator to get a personalized recommendation.</p>
+
+                <!-- BMI CALCULATOR SECTION -->
+                <div class="bmi-calculator-section" style="margin-bottom: 60px;">
+                    <h2>BMI Calculator - Get Your Personalized Plan</h2>
+                    <p class="calculator-intro">Enter your height and weight to calculate your BMI and get a custom training plan recommendation.</p>
+                    
+                    <div class="bmi-container-plans">
+                        <div class="calculator-box">
+                            <h3>Calculate Your BMI</h3>
+                            
+                            <form id="plansFormBmi">
+                                <div class="form-group">
+                                    <label for="planHeight">Height (cm):</label>
+                                    <input type="number" id="planHeight" placeholder="Enter height in cm" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="planWeight">Weight (kg):</label>
+                                    <input type="number" id="planWeight" placeholder="Enter weight in kg" required>
+                                </div>
+
+                                <button type="submit" class="bmi-btn">Calculate & Get Plan</button>
+                            </form>
+
+                            <div id="planBmiResult" class="bmi-result" style="display:none;">
+                                <p>Your BMI: <span id="planBmiValue"></span></p>
+                                <p id="planBmiCategory"></p>
+                            </div>
+                        </div>
+
+                        <div class="bmi-chart">
+                            <h3>BMI Categories</h3>
+                            <div class="category">
+                                <span class="category-label">Underweight</span>
+                                <span class="category-range">BMI < 18.5</span>
+                            </div>
+                            <div class="category">
+                                <span class="category-label">Normal Weight</span>
+                                <span class="category-range">BMI 18.5 - 24.9</span>
+                            </div>
+                            <div class="category">
+                                <span class="category-label">Overweight</span>
+                                <span class="category-range">BMI 25 - 29.9</span>
+                            </div>
+                            <div class="category">
+                                <span class="category-label">Obese</span>
+                                <span class="category-range">BMI ≥ 30</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 id="recommendedTitle" style="text-align: center; color: #fed532; margin: 60px 0 50px 0; display: none;">Your Recommended Plan</h2>
+
+                <div class="plans-grid" id="recommendedPlan" style="display: none;">
+                    <div class="plan-card" id="recommendedPlanCard">
+                        <!-- Recommended plan will be shown here -->
+                    </div>
+                </div>
+
+                <h2 style="text-align: center; color: #fed532; margin: 60px 0 50px 0;">All Available Plans</h2>
+
+                <div class="plans-grid">
+                    <div class="plan-card">
+                        <h3>🔥 Beginner</h3>
+                        <p class="plan-description">Perfect for those just starting their fitness journey. Build a solid foundation with basic exercises.</p>
+                        <ul class="plan-features">
+                            <li>3 workouts per week</li>
+                            <li>30-45 minutes per session</li>
+                            <li>Full-body exercises</li>
+                            <li>Technique focus</li>
+                        </ul>
+                        <p style="color: #3b82f6; font-size: 12px; margin-top: 15px;"><strong>Best for:</strong> BMI < 25 or just starting</p>
+                    </div>
+
+                    <div class="plan-card">
+                        <h3>💪 Intermediate</h3>
+                        <p class="plan-description">For those with basic fitness experience. Increase intensity and build muscle effectively.</p>
+                        <ul class="plan-features">
+                            <li>4 workouts per week</li>
+                            <li>45-60 minutes per session</li>
+                            <li>Split training routines</li>
+                            <li>Progressive overload</li>
+                        </ul>
+                        <p style="color: #3b82f6; font-size: 12px; margin-top: 15px;"><strong>Best for:</strong> BMI 25-29.9 or experienced</p>
+                    </div>
+
+                    <div class="plan-card">
+                        <h3>⚡ Advanced</h3>
+                        <p class="plan-description">Designed for experienced athletes. Maximize performance and reach peak physical condition.</p>
+                        <ul class="plan-features">
+                            <li>5-6 workouts per week</li>
+                            <li>60-90 minutes per session</li>
+                            <li>Specialized programs</li>
+                            <li>Peak performance training</li>
+                        </ul>
+                        <p style="color: #3b82f6; font-size: 12px; margin-top: 15px;"><strong>Best for:</strong> BMI < 25 or advanced</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="motionhub-footer">
+      <div class="footer-container">
+
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="workout.html">Workout</a></li>
+            <li><a href="nutrition.html">Nutrition</a></li>
+            <li><a href="guides.html">Guides</a></li>
+            <li><a href="fitness science.html">Fitness Science</a></li>
+            <li><a href="plans.html">Plans</a></li>
+            <li><a href="start training.html">Start Training</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-programs">
+          <h3>Programs</h3>
+          <ul>
+            <li><a href="#">Weight Training</a></li>
+            <li><a href="#">Cardio Fitness</a></li>
+            <li><a href="#">Yoga Sessions</a></li>
+            <li><a href="#">HIIT Classes</a></li>
+            <li><a href="#">Personal Coaching</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h3>Get In Touch</h3>
+          <p>Email: nanakoa2013@gmail.com</p>
+          <p>Phone: +233 53 784 7472</p>
+          <p>Location: Accra, Ghana</p>
+
+          <div class="footer-socials">
+            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 MotionHub Fitness. All rights reserved.</p>
+      </div>
+    </footer>
+    <script src="scripts/script.js" defer></script>
+</body>
+</html>

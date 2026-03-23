@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles/style.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="scripts/script.js" defer></script>
+    <title>Nutrition Hub</title>
+</head>
+
+<body>
+<!-- NAVIGATION -->
+<nav>
+    <div class="logo">
+        <img src="images/logo.png" alt="Motion Hub Logo">
+    </div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="workout.html">Workout</a>
+        <a href="nutrition.html">Nutrition</a>
+        <a href="guides.html">Guides</a>
+        <a href="fitness science.html">Fitness Science</a>
+        <a href="plans.html">Plans</a>
+        <a href="start training.html" class="cta-btn">Start Training</a>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero-slider">
+  <div class="slide active" style="background-image: url('images/cardio.jpg');"></div>
+  <div class="slide" style="background-image: url('images/dumbell 2.0.jpg');"></div>
+  <div class="slide" style="background-image: url('images/pushups 2.0.jpg');"></div>
+  <div class="hero-content1">
+      <h1>Nutrition Page</h1>
+      <p>Welcome to the nutrition guide! Discover the power of proper nutrition and learn how to fuel your body for optimal fitness performance. From essential nutrients to meal planning, we provide everything you need to make informed dietary choices and achieve your fitness goals.</p>
+  </div>
+</section>
+
+<section class="nutrition-hero">
+  <h1>Nutritional Wellness</h1>
+  <p>Proper nutrition is the foundation of a healthy and fit lifestyle. Whether you're looking to build muscle, lose weight, or improve overall health, understanding nutrition is key. Explore our comprehensive guides on nutrients, meal planning, and healthy eating habits.</p>
+</section>
+
+<!-- ESSENTIAL NUTRIENTS SECTION -->
+<section class="nutrition-section">
+  <h2>Essential Nutrients</h2>
+  <p class="section-intro">These are the key nutrients your body needs for optimal health and fitness:</p>
+  
+  <div class="nutrients-grid">
+    <div class="nutrient-card">
+      <i class="fas fa-egg"></i>
+      <h3>Proteins</h3>
+      <p>Essential for muscle building and repair. Found in chicken, fish, eggs, legumes, and dairy products. Aim for 1.6-2.2g per kg of body weight daily.</p>
+    </div>
+
+    <div class="nutrient-card">
+      <i class="fas fa-bread-slice"></i>
+      <h3>Carbohydrates</h3>
+      <p>Your body's primary energy source. Choose complex carbs like whole grains, oats, brown rice, and sweet potatoes for sustained energy.</p>
+    </div>
+
+    <div class="nutrient-card">
+      <i class="fas fa-droplet"></i>
+      <h3>Fats</h3>
+      <p>Essential for hormone production and absorption of vitamins. Include healthy fats from avocados, nuts, seeds, and olive oil.</p>
+    </div>
+
+    <div class="nutrient-card">
+      <i class="fas fa-leaf"></i>
+      <h3>Vitamins & Minerals</h3>
+      <p>Support immune function and overall health. Get these from colorful vegetables, fruits, nuts, and seeds.</p>
+    </div>
+
+    <div class="nutrient-card">
+      <i class="fas fa-droplet"></i>
+      <h3>Hydration</h3>
+      <p>Drink at least 8-10 glasses of water daily. Stay hydrated before, during, and after workouts for optimal performance.</p>
+    </div>
+
+    <div class="nutrient-card">
+      <i class="fas fa-apple"></i>
+      <h3>Fiber</h3>
+      <p>Aids digestion and keeps you full longer. Found in vegetables, fruits, whole grains, and legumes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MEAL TIMING SECTION -->
+<section class="meal-timing">
+  <h2>Best Meals for Different Times</h2>
+  
+  <div class="meal-periods">
+    <!-- Morning Meals -->
+    <div class="meal-period morning-meal">
+      <div class="meal-header">
+        <i class="fas fa-sun"></i>
+        <h3>Morning Meals</h3>
+      </div>
+      <p class="meal-timing-text">Eat within 1-2 hours of waking up</p>
+      
+      <div class="meal-items">
+        <div class="meal-item">
+          <span class="meal-icon">🥣</span>
+          <div class="meal-details">
+            <h4>Oatmeal with Berries</h4>
+            <p>Rich in carbs and fiber. Keeps you energized throughout the morning.</p>
+          </div>
+        </div>
+
+        <div class="meal-item">
+          <span class="meal-icon">🥚</span>
+          <div class="meal-details">
+            <h4>Eggs & Toast</h4>
+            <p>High in protein. Perfect for muscle recovery and satiety.</p>
+          </div>
+        </div>
+
+        <div class="meal-item">
+          <span class="meal-icon">🥗</span>
+          <div class="meal-details">
+            <h4>Greek Yogurt Parfait</h4>
+            <p>Protein-rich with probiotics. Great with granola and fresh fruits.</p>
+          </div>
+        </div>
+
+        <div class="meal-item">
+          <span class="meal-icon">🥑</span>
+          <div class="meal-details">
+            <h4>Avocado Toast</h4>
+            <p>Healthy fats and carbohydrates for sustained energy.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Afternoon/Lunch Meals -->
+    <div class="meal-period afternoon-meal">
+      <div class="meal-header">
+        <i class="fas fa-sun-bright"></i>
+        <h3>Afternoon Meals</h3>
+      </div>
+      <p class="meal-timing-text">Eat around 12-2 PM for lunch</p>
+      
+      <div class="meal-items">
+        <div class="meal-item">
+          <span class="meal-icon">🐔</span>
+          <div class="meal-details">
+            <h4>Grilled Chicken & Brown Rice</h4>
+            <p>Balanced meal with lean protein and complex carbs. Great post-workout option.</p>
+          </div>
+        </div>
+
+        <div class="meal-item">
+          <span class="meal-icon">🐟</span>
+          <div class="meal-details">
+            <h4>Salmon with Sweet Potato</h4>
+            <p>Omega-3 rich fish paired with nutrient-dense carbs.</p>
+          </div>
+        </div>
+
+        <div class="meal-item">
+          <span class="meal-icon">🥙</span>
+          <div class="meal-details">
+            <h4>Turkey & Veggie Wrap</h4>
+            <p>Light yet satisfying. Perfect for a quick lunch with wholesome ingredients.</p>
+          </div>
+        </div>
+
+        <div class="meal-item">
+          <span class="meal-icon">🍝</span>
+          <div class="meal-details">
+            <h4>Pasta with Lean Meat Sauce</h4>
+            <p>Energy-rich meal with protein. Use whole wheat pasta for better nutrition.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Evening Meals -->
+    <div class="meal-period evening-meal">
+      <div class="meal-header">
+        <i class="fas fa-moon"></i>
+        <h3>Evening Meals</h3>
+      </div>
+      <p class="meal-timing-text">Eat 2-3 hours before bedtime</p>
+      
+      <div class="meal-items">
+        <div class="meal-item">
+          <span class="meal-icon">🥩</span>
+          <div class="meal-details">
+            <h4>Lean Beef with Vegetables</h4>
+            <p>High in protein and iron. Lighter portion recommended before sleep.</p>
+          </div>
+        </div>
+
+        <div class="meal-item">
+          <span class="meal-icon">🥬</span>
+          <div class="meal-details">
+            <h4>Large Salad with Protein</h4>
+            <p>Light, nutrient-dense option with grilled chicken or tofu.</p>
+          </div>
+        </div>
+
+        <div class="meal-item">
+          <span class="meal-icon">🍲</span>
+          <div class="meal-details">
+            <h4>Vegetable Soup with Lentils</h4>
+            <p>Low-calorie, high in vitamins and minerals. Easy to digest before bed.</p>
+          </div>
+        </div>
+
+        <div class="meal-item">
+          <span class="meal-icon">🥛</span>
+          <div class="meal-details">
+            <h4>Cottage Cheese & Fruits</h4>
+            <p>Slow-digesting protein perfect for overnight muscle recovery.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BALANCED DIET SECTION -->
+<section class="balanced-diet">
+  <h2>Creating a Balanced Diet</h2>
+  
+  <div class="balance-info">
+    <div class="balance-card">
+      <h3>Daily Macro Breakdown</h3>
+      <ul class="macro-list">
+        <li><strong>Protein:</strong> 25-35% of daily calories (1.6-2.2g per kg body weight)</li>
+        <li><strong>Carbohydrates:</strong> 45-65% of daily calories (focus on complex carbs)</li>
+        <li><strong>Fats:</strong> 20-35% of daily calories (prioritize unsaturated fats)</li>
+      </ul>
+    </div>
+
+    <div class="balance-card">
+      <h3>Meal Frequency</h3>
+      <ul class="macro-list">
+        <li><strong>3 Main Meals:</strong> Breakfast, Lunch, Dinner</li>
+        <li><strong>2 Snacks:</strong> Mid-morning and afternoon snacks</li>
+        <li><strong>Hydration:</strong> 8-10 glasses of water daily</li>
+      </ul>
+    </div>
+
+    <div class="balance-card">
+      <h3>Healthy Snacks</h3>
+      <ul class="macro-list">
+        <li>🥜 Almonds and mixed nuts</li>
+        <li>🍎 Fresh fruits (apples, bananas, berries)</li>
+        <li>🥒 Vegetables with hummus</li>
+        <li>🍌 Protein bars and shakes</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- BMI CALCULATOR SECTION -->
+<section class="bmi-calculator-section">
+  <h2>BMI Calculator</h2>
+  <p class="calculator-intro">Use this tool to calculate your Body Mass Index and understand your health status.</p>
+  
+  <div class="bmi-container">
+    <div class="calculator-box">
+      <h3>Calculate Your BMI</h3>
+      
+      <form id="bmiForm">
+        <div class="form-group">
+          <label for="height">Height (cm):</label>
+          <input type="number" id="height" placeholder="Enter height in cm" required>
+        </div>
+
+        <div class="form-group">
+          <label for="weight">Weight (kg):</label>
+          <input type="number" id="weight" placeholder="Enter weight in kg" required>
+        </div>
+
+        <button type="submit" class="bmi-btn">Calculate BMI</button>
+      </form>
+
+      <div id="bmiResult" class="bmi-result" style="display:none;">
+        <p>Your BMI: <span id="bmiValue"></span></p>
+        <p id="bmiCategory"></p>
+      </div>
+    </div>
+
+    <div class="bmi-chart">
+      <h3>BMI Categories</h3>
+      <div class="category">
+        <span class="category-label">Underweight</span>
+        <span class="category-range">BMI < 18.5</span>
+      </div>
+      <div class="category">
+        <span class="category-label">Normal Weight</span>
+        <span class="category-range">BMI 18.5 - 24.9</span>
+      </div>
+      <div class="category">
+        <span class="category-label">Overweight</span>
+        <span class="category-range">BMI 25 - 29.9</span>
+      </div>
+      <div class="category">
+        <span class="category-label">Obese</span>
+        <span class="category-range">BMI ≥ 30</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RECOMMENDED MEALS PLAN -->
+<section class="recommended-meals">
+  <h2>Recommended Weekly Meal Plan</h2>
+  
+  <div class="meal-plan-grid">
+    <div class="day-plan">
+      <h3>Monday</h3>
+      <ul>
+        <li><strong>Breakfast:</strong> Oatmeal with berries & almonds</li>
+        <li><strong>Lunch:</strong> Grilled chicken with brown rice & vegetables</li>
+        <li><strong>Dinner:</strong> Salmon with sweet potato & broccoli</li>
+        <li><strong>Snacks:</strong> Greek yogurt, apple with almond butter</li>
+      </ul>
+    </div>
+
+    <div class="day-plan">
+      <h3>Tuesday</h3>
+      <ul>
+        <li><strong>Breakfast:</strong> Eggs, whole wheat toast & avocado</li>
+        <li><strong>Lunch:</strong> Turkey wrap with vegetables</li>
+        <li><strong>Dinner:</strong> Lean beef with vegetables & brown rice</li>
+        <li><strong>Snacks:</strong> Protein shake, banana</li>
+      </ul>
+    </div>
+
+    <div class="day-plan">
+      <h3>Wednesday</h3>
+      <ul>
+        <li><strong>Breakfast:</strong> Greek yogurt parfait with granola</li>
+        <li><strong>Lunch:</strong> Pasta with lean meat sauce</li>
+        <li><strong>Dinner:</strong> Grilled chicken breast with quinoa & vegetables</li>
+        <li><strong>Snacks:</strong> Mixed nuts, orange</li>
+      </ul>
+    </div>
+
+    <div class="day-plan">
+      <h3>Thursday</h3>
+      <ul>
+        <li><strong>Breakfast:</strong> Smoothie bowl with fruits & granola</li>
+        <li><strong>Lunch:</strong> Tuna salad with whole grain bread</li>
+        <li><strong>Dinner:</strong> Vegetable stir-fry with tofu & brown rice</li>
+        <li><strong>Snacks:</strong> Protein bar, berries</li>
+      </ul>
+    </div>
+
+    <div class="day-plan">
+      <h3>Friday</h3>
+      <ul>
+        <li><strong>Breakfast:</strong> Avocado toast on whole wheat bread</li>
+        <li><strong>Lunch:</strong> Chicken & vegetable soup</li>
+        <li><strong>Dinner:</strong> Baked white fish with roasted vegetables</li>
+        <li><strong>Snacks:</strong> Almonds, apple</li>
+      </ul>
+    </div>
+
+    <div class="day-plan">
+      <h3>Weekend</h3>
+      <ul>
+        <li><strong>Breakfast:</strong> Pancakes with berries (whole wheat)</li>
+        <li><strong>Lunch:</strong> Grilled turkey burger with sweet potato fries</li>
+        <li><strong>Dinner:</strong> Lean ground beef tacos with veggie toppings</li>
+        <li><strong>Snacks:</strong> Greek yogurt, nuts</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- NUTRITION TIPS -->
+<section class="nutrition-tips">
+  <h2>Nutrition Tips for Fitness Success</h2>
+  
+  <div class="tips-grid">
+    <div class="tip-card">
+      <i class="fas fa-check-circle"></i>
+      <h3>Meal Prep</h3>
+      <p>Prepare meals in advance to stay consistent with your nutrition goals and avoid unhealthy choices.</p>
+    </div>
+
+    <div class="tip-card">
+      <i class="fas fa-check-circle"></i>
+      <h3>Read Labels</h3>
+      <p>Check nutritional information to understand calories, macros, and ingredients in your food.</p>
+    </div>
+
+    <div class="tip-card">
+      <i class="fas fa-check-circle"></i>
+      <h3>Stay Hydrated</h3>
+      <p>Drink water consistently throughout the day, especially before and after workouts.</p>
+    </div>
+
+    <div class="tip-card">
+      <i class="fas fa-check-circle"></i>
+      <h3>Avoid Processed Foods</h3>
+      <p>Limit fast food and processed items. Focus on whole, natural foods for better nutrition.</p>
+    </div>
+
+    <div class="tip-card">
+      <i class="fas fa-check-circle"></i>
+      <h3>Portion Control</h3>
+      <p>Eat adequate portions but avoid overeating. Use smaller plates to help control intake.</p>
+    </div>
+
+    <div class="tip-card">
+      <i class="fas fa-check-circle"></i>
+      <h3>Consistency</h3>
+      <p>Stick to your nutrition plan consistently. Results take time and dedication.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="motionhub-footer">
+  <div class="footer-container">
+
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="workout.html">Workout</a></li>
+        <li><a href="nutrition.html">Nutrition</a></li>
+        <li><a href="#">Guides</a></li>
+         <li><a href="fitness science.html">Fitness Science</a></li>
+         <li><a href="#">Plans</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-programs">
+      <h3>Programs</h3>
+      <ul>
+        <li><a href="#">Weight Training</a></li>
+        <li><a href="#">Cardio Fitness</a></li>
+        <li><a href="#">Yoga Sessions</a></li>
+        <li><a href="#">HIIT Classes</a></li>
+        <li><a href="#">Nutrition Plans</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Get In Touch</h3>
+      <p>Email: nanakoa2013@gmail.com</p>
+      <p>Phone: +233 53 784 7472</p>
+      <p>Location: Accra, Ghana</p>
+
+      <div class="footer-socials">
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 MotionHub Fitness. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
